@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const theImage = document.getElementById("theImage");
+        const theForm = document.getElementById('theForm');
+        theForm.addEventListener('submit',(event)=>{
+          event.preventDefault()
+
+          console.log(event.target)
+          const longueur = event.target.longueur.value;
+          const largeur = event.target.largeur.value;
+          const theName = event.target.theName.value;
+          const couleurTexte = event.target.couleurTexte.value;
+          const couleurFond = event.target.couleurFond.value;
+          const urlImage = `https://placehold.co/${longueur}x${largeur}/${couleurFond}/${couleurTexte}?text=${theName}`;
+          const encodedUrl = encodeURI(urlImage);
+          theImage.src = encodedUrl
+          return false;
+        });
+      });
+
+
+/*
+        const theButton = document.getElementById("theButton");
+        const theName = document.getElementById("theName");
+        const greeting = document.getElementById("greeting");
+
+        const longueur = document.getElementById("longueur");
+        const largeur = document.getElementById("largeur");
+        const couleurTexte = document.getElementById("couleurTexte");
+        const couleurFond = document.getElementById("couleurFond");
+
+        const theImage = document.getElementById("theImage");
+
+
+        theButton.addEventListener("click", () => {
+          // const theText = encodeURIComponent(theName.value)
+          const theText = theName.value;
+          const urlImage = `https://placehold.co/${longueur.value}x${largeur.value}/${couleurFond.value}/${couleurTexte.value}?text=${theText}`;
+          const encodedUrl = encodeURI(urlImage);
+          console.log(
+            longueur.value,
+            largeur.value,
+            couleurTexte.value,
+            couleurFond.value
+          );
+          greeting.innerHTML = `Hello <strong>${theName.value}</strong>`;
+          greeting.style.backgroundColor = "red";
+          console.log(encodedUrl);
+          theImage.src = encodedUrl;
+        });
+      });
+      */
+    </script>
+  </head>
+  <body>
+    <form id="theForm">
+      Name:
+      <input placeholder="Name ..." id="theName" name="theName"/>
+      <br />
+
+      Longueur:
+      <select id="longueur" name="longueur">
+        <option value="400">400</option>
+        <option value="600">600</option>
+        <option value="800">800</option>
+      </select>
+      <br />
+
+      Largeur:
+      <select id="largeur" name="largeur">
+        <option value="400">400</option>
+        <option value="600">600</option>
+        <option value="800">800</option>
+      </select>
+      <br />
+
+      Couleur texte:
+      <select id="couleurTexte" name="couleurTexte">
+        <option value="bisque">bisque</option>
+        <option value="pink">pink</option>
+        <option value="white">white</option>
+        <option value="blue">blue</option>
+      </select>
+      <br />
+      Couleur Fond:
+      <select id="couleurFond" name="couleurFond">
+        <option value="bisque">bisque</option>
+        <option value="pink">pink</option>
+        <option value="white">white</option>
+        <option value="blue">blue</option>
+      </select>
+      <br />
+      <button id="theButton" name="theButton">ok</button>
+    </form>
+
+    <div id="greeting"></div>
+
+    <img id="theImage" src="" />
+  </body>
+</html>

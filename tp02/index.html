@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      function add(value_01, value_02) {
+        if (typeof value_01 === "number" && typeof value_02 === "number") {
+          return value_01 + value_02;
+        }
+      }
+
+      const result_somme = add(4, 5);
+      console.log("numeric", result_somme); // 9
+
+      const the_value01 = "toto";
+      const the_value02 = "tata";
+      const result_somme2 = add(the_value01, the_value02);
+      console.log("string", result_somme2);
+
+      const result_somme3 = add("2", "5");
+      console.log("string", result_somme3);
+
+      console.log(typeof "4");
+      console.log(typeof 4);
+
+      a = 2;
+
+      if (a == "2") {
+        console.log("ok");
+      } else {
+        console.log("ko");
+      }
+
+      const files = ["value 01", "value 02", "value 03", "value 04"];
+      console.log(files);
+      console.log(files[0]);
+      console.log(files.length);
+
+      console.log(files[files.length - 1]);
+
+      const last_position = files.length - 1;
+      console.log(files[last_position]);
+
+      // foreach
+      for (let i of files) {
+        console.log(i);
+      }
+
+      for (let i = 0; i < files.length; i++) {
+        // i++ => i=i+1;
+        console.log(i, files[i]);
+      }
+
+      i = 0;
+      i = i + 1;
+      i++;
+
+      const product = {
+        id: 12,
+        name: "Livre Javascript",
+        price: "12",
+        qt: 3,
+        features: ["broché", "45 pages"],
+      };
+
+      console.log(product.id);
+      console.log(product.name);
+      console.log(typeof product);
+
+      const data =
+        '[{"userId": 1,"id": 1,"title": "delectus aut autem","completed": false},{"userId": 1,"id": 2,"title": "quis ut nam facilis et officia qui","completed": false},{"userId": 1,"id": 3,"title": "fugiat veniam minus","completed": false}]';
+      const todo_list = JSON.parse(data);
+      console.log(todo_list);
+
+      for (let i of todo_list) {
+        console.log(i.title);
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

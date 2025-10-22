@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html>
+   <head>
+    <title>Le titre du document</title>
+    <meta name="description" content="La description de la page" />
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // 
+        // console.log("Hello");
+        // console.error('Erreur !!!')
+        var a = 2;
+
+        console.log(a);
+        //  alert("Hello");
+        // name = prompt("Hello");
+        name = "Fred"
+        greeting = 'Hello '+name;
+        greeting = `Hello ${name}`
+        console.log(greeting);
+        
+        c = "L'orage gronde"
+        c = 'L\'orage gronde'
+        
+        function add(val1,val2){
+            var result = val1+val2
+            return result
+        }
+
+        function thefunction(){
+            if(true){
+                let truc = 0;
+                const a = 2;
+                // a = 3;
+                console.log("thefunction",truc);
+                console.log("thefunction",a);
+            }
+        }
+
+        r1 = add(4,5)
+        console.log(r1)
+        
+        r2 = add(44,55)
+        console.log(r2)
+        // console.log(result);
+        // console.log(window);
+        thefunction();
+        
+
+
+        function division(value_01, value_02){
+            const quotient = value_01 / value_02
+
+            return quotient
+        }
+
+        const result_division = division(4,2)
+        console.log(result_division) // 2
+
+
+        const result_division2 = division(41,24)
+        const result_division3 = division(141,424)
+    
+    </script>
+
+
+   </head>
+   <body>
+      <h1>Hello</h1>
+      <br/>
+      <h2 class="bisque">Hello 2</h2>
+      <p class="bisque">
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+        
+        <h3>Unordered list</h3>
+        <ul> 
+            <li>List item 01</li>
+            <li>List item 02</li>
+            <li>List item 03</li>
+        </ul>
+
+        <h3>Ordered list</h3>
+        <ol>
+            <li>List item 01</li>
+            <li>List item 02</li>
+            <li>List item 03</li>
+        </ol>
+      </p>
+   </body>
+</html>
+
+

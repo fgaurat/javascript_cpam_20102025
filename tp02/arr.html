@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      function addAll(...theTableau){
+        console.log(theTableau)
+       let theResult = 0
+        for(let i of theTableau){
+          theResult = theResult+i
+        }
+
+        return theResult
+      }
+      
+
+      const arr = [1,2,3,4,5];
+      const somme = addAll(...arr); // 15
+      console.log("somme",somme)
+
+
+
+      const somme2 =  addAll(1,2,3,4,5,56)
+      console.log(somme2)
+      console.log("somme2",somme2,"toto")
+
+
+
+      function hello(...params){
+        console.log(params)
+        console.log("hello",params)
+      }
+
+
+      hello('gaurat',"fred",49)
+    </script>
+  </head>
+  <body></body>
+</html>

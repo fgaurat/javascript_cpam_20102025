@@ -1,0 +1,11 @@
+h1{
+    color: blue;
+    background-color: red;
+}
+.bisque{
+    color: bisque;
+}
+
+body > ul > li:nth-child(2){
+    font-weight: bold;
+}

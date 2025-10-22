@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <script>
+      
+      const p1 = {
+        id:1,
+        title:"Javascript"
+      }
+      const p2 = {
+        id:2,
+        title:"HTML"
+      }
+      const p3 = {
+        id:3,
+        title:"CSS"
+      }
+
+      // const arr =[p1,p2,p3]
+      let arr = [];
+      arr.push(p1)
+      arr.push(p2)
+      arr.push(p3)
+
+      const the_json = JSON.stringify(arr);
+      console.log(the_json);
+
+      console.log(typeof arr);
+      console.log(typeof the_json);
+
+      // HelloWorld => PascalCase, UpperCamelCase
+      // helloWorld => camelCase
+      // hello_world => snake_case
+      // hello-world => kebab-case
+      const obj = JSON.parse(the_json);
+      console.log(obj);
+
+      const v1 = "toto"
+      const arr3 = [v1,"tata","titi"]
+      arr3.push("tutu")
+
+      console.log(arr3)
+      
+      arr3[0]="truc"
+      console.log(arr3)
+      
+      // arr3 = []
+      // v1 = "truc"
+
+
+
+    </script>
+  </head>
+  <body></body>
+</html>
